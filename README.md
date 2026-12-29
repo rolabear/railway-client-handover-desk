@@ -2,7 +2,13 @@
 
 A small self-hosted website launch checklist for independent web designers and small agencies. Create projects with ten practical launch tasks, add custom items, track completion and export all your data as JSON. No third-party libraries, no external API calls and no analytics.
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/client-handover-desk)
+
+Deploy using the tested Railway Marketplace template, which configures the storage volume, domain and generated password automatically. If you're new to Railway, [this referral link](https://railway.com?referralCode=0cj2pW) may provide eligible signup credits; Thumb Digital may earn hosting credits from qualifying paid referrals.
+
 ## Deploy to Railway
+
+Alternatively, deploy manually:
 
 1. Create a service from this public GitHub repository.
 2. Attach a persistent volume mounted at `/data`. Do not skip this step.
